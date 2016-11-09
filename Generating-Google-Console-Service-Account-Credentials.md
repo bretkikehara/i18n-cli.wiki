@@ -15,3 +15,12 @@
 ![Copy the service account email.][service-step-3]
 9. Share the locale spread sheet
 ![Share the locale spread sheet][service-step-3-1]
+
+
+[service-step-1]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-1.png "Service step 1"
+[service-step-1-1]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-1-1.png "Service step 1-1"
+[service-step-2]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-2.png "Service step 2"
+[service-step-2-1]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-2-1.png "Service step 2-1"
+[service-step-2-2]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-2-2.png "Service step 2-2"
+[service-step-3]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-3.png "Service step 3"
+[service-step-3-1]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-3-1.png "Service step 3-1"
