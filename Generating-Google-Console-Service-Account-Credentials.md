@@ -1,0 +1,17 @@
+1. [Logon to the Google Console Dashboard](https://console.developers.google.com)
+2. Go to the Credentials page
+![Go to the Credentials page][service-step-1]
+3. Create a new credentials
+![Create a new credentials][service-step-1-1]
+4. Set credentials to use JSON key type
+![Set credentials to use JSON key type][service-step-2]
+5. Create a new service account
+![Create a new service account][service-step-2-1]
+6. Give the service account a role of `Service Account Actor`
+![Give the service account a role][service-step-2-2]
+7. If you don't remember the service account email, open the `manage service accounts` link
+![open the `manage service accounts` link][service-step-1-1]
+8. Copy the service account email.
+![Copy the service account email.][service-step-3]
+9. Share the locale spread sheet
+![Share the locale spread sheet][service-step-3-1]
