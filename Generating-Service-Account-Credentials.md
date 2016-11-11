@@ -13,7 +13,8 @@
 [![open the `manage service accounts` link][service-step-1-1]][image-step-1-1]
 8. Copy the service account email.
 [![Copy the service account email.][service-step-3]][image-step-3]
-9. Share the locale spread sheet
+9. Create a Google Spreadsheet with a shared email account.
+10. Share the locale spread sheet with the service account email.
 [![Share the locale spread sheet][service-step-3-1]][image-step-3-1]
 
 
