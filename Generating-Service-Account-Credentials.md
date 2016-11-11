@@ -16,6 +16,9 @@
 9. Create a Google Spreadsheet with a shared email account.
 10. Share the locale spread sheet with the service account email.
 [![Share the locale spread sheet][service-step-3-1]][image-step-3-1]
+11. Ensure that the Google Sheets or Drive API is enabled.
+[![Enable API][service-step-4]][image-step-4]
+[![Share the locale spread sheet][service-step-4-1]][image-step-4-1]
 
 
 [image-step-1]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-1.pn
@@ -33,8 +36,14 @@
 [image-step-2-2]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-2-2.png
 [service-step-2-2]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-2-2.png "Service step 2-2"
 
-[image-step-3]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-3.pn
+[image-step-3]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-3.png
 [service-step-3]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-3.png "Service step 3"
 
 [image-step-3-1]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-3-1.png
 [service-step-3-1]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-3-1.png "Service step 3-1"
+
+[image-step-4]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-4.png
+[service-step-4]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-4.png "Service step 4"
+
+[image-step-4-1]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-4-1.png
+[service-step-4-1]: https://raw.githubusercontent.com/bretkikehara/i18n-cli/master/assets/step-4-1.png "Service step 4-1"
